@@ -23,5 +23,3 @@ The user interaction part should look like the content as seen below by starting
 * 🅱️ utton "_**ALTERNATIVE**_" should show a way how to catch a situation when forgetting the keyword _**new**_.
 
 To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
-
-STILL IN WORK!
