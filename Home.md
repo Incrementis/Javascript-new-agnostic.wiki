@@ -8,7 +8,7 @@
 
 The keyword _**new**_ could be used to execute a [constructor function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/constructor).
 
-Forgetting keyword _**new**_ should not lead to an error unless [strict mode](https://github.com/Incrementis/Javascript-strict-mode-/wiki) is used. And the result would be global variables if those are instanced with [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki).
+Forgetting keyword _**new**_ should not lead to an error unless [strict mode](https://github.com/Incrementis/Javascript-strict-mode-/wiki) is used. The result using no strict mode would be global variables if those are instanced with [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki).
 
 Also an alternative could be used as found in the file "[**new.js**](https://github.com/Incrementis/Javascript-new-agnostic/blob/master/new.js)" within the function _**alternative**_.
  
