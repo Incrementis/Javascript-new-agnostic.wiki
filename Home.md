@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)
 ***
 
 The keyword _**new**_ could be used to execute a [constructor function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/constructor).
